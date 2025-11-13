@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RDX Technologies</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='favicon-16x16.png') }}">
+
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo silkscreen-bold">RDX Technologies</div>
+        <div class="burger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="/">Home</a>
+            <a href=/#story>Our Story</a>
+            <a href="/services">Services</a>
+            <a href="/store">Store</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-text silkscreen-bold">RDX Technologies</h1>
+            <p class="mission silkscreen-regular">We are a business that buys and sells electronic parts as-is. The business began when our CEO, T0K1M1 (not revealing their real name) originally bought and sold phones for a living. They realized that we throw away old electronics that contain precious materials, which could be repurposed for better use. Our mission is to rescue discarded tech, breathe new life into devices, and turn what was once waste into valuable products.</p>
+        </div>
+      <div class="hero-visual">
+    <div class="placeholder silkscreen-regular">
+        <img src="{{ url_for('static', filename='images/Gemini_Generated_Image_638pi8638pi8638p-removebg-preview.png') }}" alt="image">
+    </div>
+</div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about silkscreen-regular" id="story">
+        <h2 class="silkscreen-bold">Our Story</h2>
+        <p>From a young age, I was always fascinated by technology — the way devices connected people, solved problems, and shaped the world around us. As I transitioned into my teenage years, that curiosity grew into a genuine passion. I became obsessed with understanding how phones worked, learning everything I could about their specs, performance, and design.
+
+Over time, that interest evolved into something deeper: a desire to repair, rebuild, and improve the devices I once admired. What started as curiosity turned into skill, and what began as a hobby became a purpose. Today, I dedicate myself to giving technology a second life — helping others keep their devices running and inspiring people to see the beauty in how things work.
+
+This journey is more than just fixing phones — it’s about growth, passion, and a love for technology that keeps me moving forward every day.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="silkscreen-regular">
+        &copy; 2025 RDX Technologies. All rights reserved.
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purchase Successful - RDX Technologies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo silkscreen-bold">RDX Technologies</div>
+        <div class="burger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="/">Home</a>
+            <a href="/#story">Our Story</a>
+            <a href="/services">Services</a>
+            <a href="/store">Store</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <section style="padding: 150px 20px; text-align: center;" class="silkscreen-regular">
+        <h1 class="silkscreen-bold" style="color: #00ff00; font-size: 48px;">✅ Payment Successful!</h1>
+        <p style="font-size: 24px; margin: 20px 0;">Thank you for your purchase!</p>
+        <p>We'll contact you soon about your order.</p>
+        <a href="/store" style="display: inline-block; margin-top: 30px; padding: 15px 30px; background: #007bff; color: white; text-decoration: none; border-radius: 5px;">Back to Store</a>
+    </section>
+
+    <footer class="silkscreen-regular">
+        &copy; 2025 RDX Technologies. All rights reserved.
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

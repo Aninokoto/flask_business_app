@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RDX Technologies</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='favicon-16x16.png') }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo silkscreen-bold">RDX Technologies</div>
+    <div class="burger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="/">Home</a>
+      <a href="/#story">Our Story</a>
+      <a href="/services" class="active">Services</a>
+      <a href="/store">Store</a>
+      <a href="/contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Pricing Section -->
+  <section class="pricing-section silkscreen-regular" style="padding-top: 140px;">
+    <h2 class="silkscreen-bold">Phone Repair Plans</h2>
+    <p class="pricing-subtext">Choose a repair plan that fits your device and your budget.</p>
+
+    <div class="pricing-boxes">
+      <!-- Basic Plan -->
+      <div class="pricing-box">
+        <h3 class="silkscreen-bold" style="color: #00b8d9;">Regular</h3>
+        <p class="price">$8.99</p>
+        <ul>
+          <li>Standard screen/battery repairs</li>
+          <li>3-day average repair time</li>
+          <li>30-day limited warranty</li>
+          <li>OEM-quality replacement parts</li>
+        </ul>
+        <button class="price-btn">Select Plan</button>
+      </div>
+
+      <!-- Premium Plan -->
+      <div class="pricing-box highlight">
+        <h3 class="silkscreen-bold" style="color: #007bff;">Dynamic</h3>
+        <p class="price">$17.99</p>
+        <ul>
+          <li>Fast priority repair (within 24h)</li>
+          <li>Full diagnostic check</li>
+          <li>90-day warranty</li>
+          <li>Top-grade replacement parts</li>
+          <li>Free cleaning & tune-up</li>
+        </ul>
+        <button class="price-btn">Select Plan</button>
+        <div class="recommended">Recommended</div>
+      </div>
+
+      <!-- Premium Max Plan -->
+      <div class="pricing-box">
+        <h3 class="silkscreen-bold" style="color: #ff7a00;">Xtreme</h3>
+        <p class="price">$29.99</p>
+        <ul>
+          <li>Instant VIP repair (same-day)</li>
+          <li>Lifetime warranty</li>
+          <li>Data backup & restore</li>
+          <li>Custom mod/tuning included</li>
+          <li>Premium parts + water resistance check</li>
+        </ul>
+        <button class="price-btn">Select Plan</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="silkscreen-regular">
+    &copy; 2025 RDX Technologies. All rights reserved.
+  </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RDX Technologies</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ url_for('static', filename='favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ url_for('static', filename='favicon-16x16.png') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+    <!-- Navbar -->
+    <!-- Navbar -->
+<nav class="navbar">
+    <div class="logo silkscreen-bold">RDX Technologies</div>
+    <div class="burger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+    <div class="nav-links" id="navLinks">
+        <a href="/">Home</a>
+        <a href=/#story>Our Story</a>
+        <a href="/services">Services</a>
+        <a href="/store">Store</a>
+        <a href="/contact">Contact</a>
+    </div>
+</nav>
+
+    </nav>
+
+    <!-- Store Section -->
+    <section class="store silkscreen-regular">
+        <h2 class="silkscreen-bold">Our Products</h2>
+        <div class="products-container">
+            <!-- Product 1: iPhone 15 -->
+            <div class="card">
+               <div class="card-image">
+        <img src="{{ url_for('static', filename='images/iph15-front.png') }}" alt="iPhone 15">
+    </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">iPhone 15</h3>
+                    <p class="price">$500</p>
+                    <button onclick="openModal(
+                        'iPhone 15', 
+                        '$500', 
+                        'The latest iPhone 15 with advanced camera system, A17 Pro chip, and stunning display. Perfect for photography and everyday use.',
+                        '{{ url_for('static', filename='images/iph15-front.png') }}',
+                        '{{ url_for('static', filename='images/iph15-frontS.png') }}',
+                        '{{ url_for('static', filename='images/iph15-side.png') }}'
+                    )">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 2: Samsung S24 -->
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='images/Sam24-front.png') }}" alt="Samsung S24">
+                </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">Samsung S24</h3>
+                    <p class="price">$899</p>
+                    <button onclick="openModal(
+                        'Samsung S24', 
+                        '$899', 
+                        'Flagship Samsung phone with Galaxy AI, stunning 6.2-inch display, and powerful Snapdragon processor. Perfect for creators.',
+                        '{{ url_for('static', filename='images/Sam24-front.png') }}',
+                        '{{ url_for('static', filename='images/Sam24-c.png') }}',
+                        '{{ url_for('static', filename='images/Sam24-c2.png') }}'
+                    )">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 3: Google Pixel 8 -->
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{url_for('static', filename='images/gp8-front.png')}}" alt="Google Pixel 8">
+                </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">Google Pixel 8</h3>
+                    <p class="price">$799</p>
+                    <button onclick="openModal(
+                        'Google Pixel 8', 
+                        '$799', 
+                        'Google Pixel 8 with incredible computational photography, AI-powered Magic Eraser, and pure Android experience.',
+                        '{{ url_for('static', filename='images/gp8-front.png')}}',
+                        '{{ url_for('static', filename='images/gp8-c.png')}}',
+                        '{{ url_for('static', filename='images/gp8-back.png')}}'
+                    )">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 4: OnePlus 12 -->
+            <div class="card">
+                <div class="card-image">
+                    <img src="{{url_for('static', filename='images/op12-front.png')}}" alt="OnePlus 12">
+                </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">OnePlus 12</h3>
+                    <p class="price">$799</p>
+                    <button onclick="openModal(
+                        'OnePlus 12', 
+                        '$799', 
+                        'Ultra-fast OnePlus 12 with Snapdragon 8 Gen 3, 120Hz display, and warp charge technology for quick charging.',
+                        '{{ url_for('static', filename='images/op12-front.png')}}',
+                        '{{ url_for('static', filename='images/op12-s.png')}}',
+                        'IMAGE_URL_3_HERE'
+                    )">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 5: iPhone 14 Pro -->
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NHz7PtSu85FSWNfcD9a2AgXrcpF8Dm3buA&s" alt="iPhone 14 Pro">
+                </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">iPhone 14 Pro</h3>
+                    <p class="price">$599</p>
+                    <button onclick="openModal(
+                        'iPhone 14 Pro', 
+                        '$599', 
+                        'Previous generation iPhone Pro with Dynamic Island, ProMotion display, and powerful camera system. Great value.',
+                        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-NHz7PtSu85FSWNfcD9a2AgXrcpF8Dm3buA&s',
+                        'IMAGE_URL_2_HERE',
+                        'IMAGE_URL_3_HERE'
+                    )">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 6: Xiaomi 13 -->
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KdUgXoGqjKITdW_HpzKH7O1pPA4YiGsLkw&s" alt="Xiaomi 13">
+                </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">Xiaomi 13</h3>
+                    <p class="price">$499</p>
+                    <button onclick="openModal(
+                        'Xiaomi 13', 
+                        '$499', 
+                        'Xiaomi 13 with Snapdragon processor, impressive display, and great battery life. Best value flagship.',
+                        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-KdUgXoGqjKITdW_HpzKH7O1pPA4YiGsLkw&s',
+                        'IMAGE_URL_2_HERE',
+                        'IMAGE_URL_3_HERE'
+                    )">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 7: Samsung Z Fold 5 -->
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe44qS3XsYY3DsNTObV_QjxYGRvI18DGfEcg&s" alt="Samsung Z Fold 5">
+                </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">Samsung Z Fold 5</h3>
+                    <p class="price">$1,799</p>
+                    <button onclick="openModal(
+                        'Samsung Z Fold 5', 
+                        '$1,799', 
+                        'Innovative foldable phone with stunning flexible display, powerful processing power, and multitasking capabilities.',
+                        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe44qS3XsYY3DsNTObV_QjxYGRvI18DGfEcg&s',
+                        'IMAGE_URL_2_HERE',
+                        'IMAGE_URL_3_HERE'
+                    )">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 8: Samsung Galaxy S22 -->
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSxnC3rbHDELSh3pI6ux7cnq1GM70h0VdTcBfLYxEkRwVjInfsxuzVA1t6zdn-CQb2x4ME1nhg8lEfDTncM1AMnSM89aFqBYixz4UYgVAzYEN5-LNryWxJv" alt="Samsung Galaxy S22">
+                </div>
+                <div class="card-content">
+                    <h3 class="silkscreen-bold">Samsung Galaxy S22</h3>
+                    <p class="price">$450</p>
+                    <button onclick="openModal(
+                        'Samsung Galaxy S22', 
+                        '$450', 
+                        'Samsung Galaxy S22 with excellent camera system, smooth 120Hz display, and long-lasting battery. Perfect everyday phone.',
+                        'https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSxnC3rbHDELSh3pI6ux7cnq1GM70h0VdTcBfLYxEkRwVjInfsxuzVA1t6zdn-CQb2x4ME1nhg8lEfDTncM1AMnSM89aFqBYixz4UYgVAzYEN5-LNryWxJv',
+                        'IMAGE_URL_2_HERE',
+                        'IMAGE_URL_3_HERE'
+                    )">View Details</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="silkscreen-regular">
+        &copy; 2025 RDX Technologies. All rights reserved.
+    </footer>
+
+    <!-- Modal for Product Details - ROBLOX STYLE -->
+    <div id="productModal" class="modal">
+        <div class="modal-content-roblox">
+            <span class="close" onclick="closeModal()">&times;</span>
+            
+            <div class="modal-layout">
+                <!-- Left Side: Images -->
+                <div class="modal-left">
+                    <!-- Big Main Image -->
+                    <div class="main-image-container">
+                        <img id="mainImage" src="" alt="Main Product Image">
+                    </div>
+                    
+                    <!-- Thumbnail Images Below -->
+                    <div class="thumbnail-container">
+                        <img class="thumbnail" id="thumb1" src="" alt="Thumbnail 1" onclick="changeMainImage('thumb1')">
+                        <img class="thumbnail" id="thumb2" src="" alt="Thumbnail 2" onclick="changeMainImage('thumb2')">
+                        <img class="thumbnail" id="thumb3" src="" alt="Thumbnail 3" onclick="changeMainImage('thumb3')">
+                    </div>
+                </div>
+                
+                <!-- Right Side: Product Info -->
+                <div class="modal-right">
+                    <h2 id="modalTitle" class="silkscreen-bold"></h2>
+                    <p id="modalPrice" class="modal-price"></p>
+                    <p id="modalDescription" class="modal-description"></p>
+                   <button class="modal-button" onclick="closeModal()">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+        <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
