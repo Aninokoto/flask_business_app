@@ -4,7 +4,6 @@ import stripe
 app = Flask(__name__)
 
 # Get your keys from https://dashboard.stripe.com/test/apikeys
-stripe.api_key = "sk_test_51SS9D41KyWaK9F6Un8H3yKCTxN3qLEfrbEHE1tCCxToHKfFJlJiIWTgwc0yRevCtu2VQTsEzshyDt18KTN6jZgdr00R5mH5bau"  # Replace with your actual key
 
 @app.route('/')
 def home():
